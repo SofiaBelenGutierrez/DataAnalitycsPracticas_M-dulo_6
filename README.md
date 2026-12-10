@@ -1,2 +1,4 @@
-# DataAnalitycsPracticas_M-dulo_6
-Pre Entregas y prácticas de curso Data Analytics 2026
+# DataAnalitycsPracticas_Módulo_6
+
+Abrir el archivo .pbix para consultar el proceso ETL requerido en la entrega 6. 
+El mismo se encuentra documentado en el PDF adjunto.
